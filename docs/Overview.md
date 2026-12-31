@@ -15,9 +15,9 @@ sqlitex is described in the [README](../README.md) as "SQLite extensions in Rust
 > The repository is a placeholder at the idea stage. It has no source code, no build files, no
 > tests and no CI workflows.
 
-There is nothing to build, install or use yet, and the repository does not contain a plan or
-roadmap, so this vault has no architecture, module, build or usage notes. Add them when the
-first code lands.
+There is nothing to build, install or use yet, so this vault has no architecture, module, build
+or usage notes. Add them when the first code lands. The open decisions are listed in
+[[remaining-work|Remaining work]].
 
 ## What the repository contains
 
